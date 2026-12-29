@@ -20,7 +20,7 @@ nav_order: 2
 <div class="publication-intro">
   <p class="publication-intro__eyebrow">Research output · 2026</p>
   <h2>Research publications</h2>
-  <p>Selected work spanning intelligent robot skill generation, millimeter-wave and Ku-band antenna design, and data-driven renewable-energy monitoring. Publication status is shown with each record.</p>
+  <p>Fourteen conference papers span robot skill generation, millimeter-wave and Ku-band antenna design, and renewable-energy monitoring. Ten are listed as published with DOI links; four are accepted with publication details processing.</p>
 </div>
 
 <!-- Bibsearch Feature -->

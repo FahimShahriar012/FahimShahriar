@@ -33,7 +33,126 @@ cv:
         start_date: 2018
         end_date: 2020
 
-    Research Experience:
+    Publications:
+      - title: Hand-Gesture-Guided One-Demo-to-Many Robot Skill Generation with Teacher-Weighted Residual Correction in MuJoCo
+        authors: [Fahim Shahriar et al.]
+        journal: 2026 IEEE 5th International Conference on Robotics, Automation, Artificial Intelligence and Internet of Things (RAAICON)
+        publisher: 2026 IEEE 5th International Conference on Robotics, Automation, Artificial Intelligence and Internet of Things (RAAICON)
+        date: "2026-08-24"
+        summary: Accepted; publication details processing.
+
+      - title: Human-Demonstration-Guided Warehouse Navigation with Safety-Aware Gap Reasoning for Mobile Robots
+        authors: [Fahim Shahriar et al.]
+        journal: 2026 IEEE 5th International Conference on Robotics, Automation, Artificial Intelligence and Internet of Things (RAAICON)
+        publisher: 2026 IEEE 5th International Conference on Robotics, Automation, Artificial Intelligence and Internet of Things (RAAICON)
+        date: "2026-08-24"
+        summary: Accepted; publication details processing.
+
+      - title: A Compact Wideband Two-Port MIMO Antenna with Enhanced Isolation for 5G Millimeter-Wave Communication
+        authors: [Fahim Shahriar et al.]
+        journal: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        publisher: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        date: 2026-08
+        doi: 10.1109/marscon68779.2026.11824463
+        url: https://doi.org/10.1109/marscon68779.2026.11824463
+        summary: Published.
+
+      - title: A Graphene-Based MNG Terahertz Narrowband Metamaterial Absorber for Sensing Applications
+        authors: [Fahim Shahriar et al.]
+        journal: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        publisher: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        date: 2026-08
+        doi: 10.1109/marscon68779.2026.11824265
+        url: https://doi.org/10.1109/marscon68779.2026.11824265
+        summary: Published.
+
+      - title: A Rotationally Symmetric Zigzag-Shaped Triple-Band Metamaterial Absorber for Petroleum Liquid Sensing
+        authors: [Fahim Shahriar et al.]
+        journal: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        publisher: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        date: 2026-08
+        doi: 10.1109/marscon68779.2026.11824114
+        url: https://doi.org/10.1109/marscon68779.2026.11824114
+        summary: Published.
+
+      - title: Compact High Performance MIMO Antenna Supporting 5G Millimeter-Wave Band Applications
+        authors: [Fahim Shahriar et al.]
+        journal: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        publisher: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        date: 2026-08
+        doi: 10.1109/marscon68779.2026.11824185
+        url: https://doi.org/10.1109/marscon68779.2026.11824185
+        summary: Published.
+
+      - title: Design and Analysis of a Compact Triple-Band Dual-Port MIMO Microstrip Antenna for 5G Millimeter-Wave Applications
+        authors: [Fahim Shahriar et al.]
+        journal: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        publisher: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        date: 2026-08
+        doi: 10.1109/marscon68779.2026.11824232
+        url: https://doi.org/10.1109/marscon68779.2026.11824232
+        summary: Published.
+
+      - title: Design and Analysis of a Sub-6 GHz CSRR-Integrated Microstrip Patch Antenna for S-Band and C-Band Applications
+        authors: [Fahim Shahriar et al.]
+        journal: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        publisher: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        date: 2026-08
+        doi: 10.1109/marscon68779.2026.11823879
+        url: https://doi.org/10.1109/marscon68779.2026.11823879
+        summary: Published.
+
+      - title: Metamaterial Superstrate-Assisted Resonance Suppression in a Dual-Band Patch Antenna for Ku-Band Satellite and Wireless Communications
+        authors: [Fahim Shahriar et al.]
+        journal: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        publisher: 2026 IEEE International Conference on Microwave, Antennas, RF and Sensors (MARSCON)
+        date: 2026-08
+        doi: 10.1109/marscon68779.2026.11824438
+        url: https://doi.org/10.1109/marscon68779.2026.11824438
+        summary: Published.
+
+      - title: A Slot-Loaded Dual-Band Sub-THz Microstrip Antenna for Beyond 5G/6G Wireless and Sensing Applications
+        authors: [Fahim Shahriar et al.]
+        journal: 2026 International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII)
+        publisher: 2026 International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII)
+        date: 2026-06
+        doi: 10.1109/peccii70991.2026.11661828
+        url: https://doi.org/10.1109/peccii70991.2026.11661828
+        summary: Published.
+
+      - title: Compact Triple Band Dual Port MIMO Microstrip Antenna for V and E Band mmWave Applications
+        authors: [Fahim Shahriar et al.]
+        journal: 2026 International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII)
+        publisher: 2026 International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII)
+        date: 2026-06
+        doi: 10.1109/peccii70991.2026.11661946
+        url: https://doi.org/10.1109/peccii70991.2026.11661946
+        summary: Published.
+
+      - title: Performance Analysis of a Slot-Loaded mmWave Antenna with Dual-Resonant Wideband Characteristics
+        authors: [Fahim Shahriar et al.]
+        journal: 2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence and Networking (QPAIN)
+        publisher: 2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence and Networking (QPAIN)
+        date: "2026-04-16"
+        doi: 10.1109/qpain69676.2026.11546601
+        url: https://doi.org/10.1109/qpain69676.2026.11546601
+        summary: Published.
+
+      - title: A Dual-Band 2 x 2 Microstrip Array Antenna with Perforated Patch for High-Performance X and Ku-Band Operations
+        authors: [Fahim Shahriar et al.]
+        journal: 5th IEEE International Conference on Signal Processing, Information, Communication and Systems (SPICSCON 2026)
+        publisher: 5th IEEE International Conference on Signal Processing, Information, Communication and Systems (SPICSCON 2026)
+        date: "2026-07-30"
+        summary: Accepted; publication details processing.
+
+      - title: A Robust Unsupervised Framework for Wind-Turbine Operational Anomaly Detection Using Multiple Detectors and Engineered Features
+        authors: [Fahim Shahriar et al.]
+        journal: 14th IEEE International Conference on Electrical and Computer Engineering (ICECE 2026)
+        publisher: 14th IEEE International Conference on Electrical and Computer Engineering (ICECE 2026)
+        date: "2026-11-19"
+        summary: Accepted; publication details processing.
+
+    Experience:
       - company: Southwest Petroleum University (SWPU)
         position: Undergraduate Researcher
         location: Chengdu, China
@@ -41,7 +160,6 @@ cv:
         summary: >-
           Research across antenna simulation, metamaterial absorbers, robot skill generation, and renewable-energy data analysis. Current methods include CST Studio Suite, MuJoCo, ROS 2, Python, and OpenCV.
 
-    Engineering Internship:
       - company: Engineering and energy equipment industry
         position: Production Intern
         location: China
@@ -50,7 +168,7 @@ cv:
         summary: >-
           Gained production-floor exposure to engineering equipment, PLC and variable-frequency-drive systems, and industrial monitoring.
 
-    Volunteer Experience:
+    Volunteer:
       - company: China Red Cross Society volunteer activities at Southwest Petroleum University (SWPU)
         position: Volunteer
         location: Chengdu, China
@@ -58,20 +176,20 @@ cv:
         summary: Participating in China Red Cross Society volunteer activities at SWPU.
 
     Skills:
-      - label: Programming and robot control
-        details: "Python, C/C++, MATLAB, SQL, Cartesian control, inverse kinematics, contact-rich manipulation"
+      - name: Programming and robot control
+        keywords: [Python, C/C++, MATLAB, SQL, Cartesian control, inverse kinematics, contact-rich manipulation]
 
-      - label: Robotics and simulation tools
-        details: "Franka Emika Panda, MuJoCo, ROS 2, Webots, OpenCV"
+      - name: Robotics and simulation tools
+        keywords: [Franka Emika Panda, MuJoCo, ROS 2, Webots, OpenCV]
 
-      - label: Embedded systems and automation
-        details: "STM32, Raspberry Pi, PLC, IoT, Keil µVision, MATLAB/Simulink"
+      - name: Embedded systems and automation
+        keywords: [STM32, Raspberry Pi, PLC, IoT, Keil µVision, MATLAB/Simulink]
 
-      - label: Wireless communications and antenna design
-        details: "5G/6G MIMO, millimeter-wave antennas, terahertz antennas, Ku-band, metamaterial absorbers, CST Studio Suite"
+      - name: Wireless communications and antenna design
+        keywords: [5G/6G MIMO, millimeter-wave antennas, terahertz antennas, Ku-band, metamaterial absorbers, CST Studio Suite]
 
-      - label: Sustainable energy systems
-        details: "PVsyst, photovoltaic simulation, smart grids, unsupervised wind-turbine operational anomaly detection"
+      - name: Sustainable energy systems
+        keywords: [PVsyst, photovoltaic simulation, smart grids, unsupervised wind-turbine operational anomaly detection]
 
-      - label: Engineering and research software
-        details: "CST Studio Suite, COMSOL, SolidWorks, PTC Creo, AutoCAD, Gazebo, SCAPS-1D, NI Multisim, LaTeX, OriginPro"
+      - name: Engineering and research software
+        keywords: [CST Studio Suite, COMSOL, SolidWorks, PTC Creo, AutoCAD, Gazebo, SCAPS-1D, NI Multisim, LaTeX, OriginPro]
