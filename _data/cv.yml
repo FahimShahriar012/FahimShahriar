@@ -1,6 +1,6 @@
 cv:
   name: Fahim Shahriar
-  headline: Undergraduate Researcher | Electrical Engineering and Automation
+  headline: Undergraduate Researcher in Robotics, Wireless Communications & Sustainable Energy
   location: Chengdu, China
   social_networks:
     - network: GitHub
@@ -12,7 +12,7 @@ cv:
     Research Focus:
       - label: Focus
         details: >-
-          Research interests include robotic manipulation and human-robot interaction, next-generation wireless communications, and sustainable energy systems. Long-term goals include autonomous driving and industry-level digital transformation bridging simulation and real-world deployment.
+          Robotic manipulation and human-robot interaction; 5G/6G MIMO and millimeter-wave/THz antennas; metamaterial absorbers; photovoltaic systems, smart grids, and wind-turbine anomaly detection. Long-term interests include autonomous driving and digital transformation from simulation to deployment.
 
     Education:
       - institution: Southwest Petroleum University (SWPU)
@@ -33,7 +33,24 @@ cv:
         start_date: 2018
         end_date: 2020
 
-    Volunteer:
+    Research Experience:
+      - company: Southwest Petroleum University (SWPU)
+        position: Undergraduate Researcher
+        location: Chengdu, China
+        start_date: 2024
+        summary: >-
+          Research across antenna simulation, metamaterial absorbers, robot skill generation, and renewable-energy data analysis. Current methods include CST Studio Suite, MuJoCo, ROS 2, Python, and OpenCV.
+
+    Engineering Internship:
+      - company: Engineering and energy equipment industry
+        position: Production Intern
+        location: China
+        start_date: 2026-07
+        end_date: 2026-08
+        summary: >-
+          Gained production-floor exposure to engineering equipment, PLC and variable-frequency-drive systems, and industrial monitoring.
+
+    Volunteer Experience:
       - company: China Red Cross Society volunteer activities at Southwest Petroleum University (SWPU)
         position: Volunteer
         location: Chengdu, China
@@ -42,13 +59,19 @@ cv:
 
     Skills:
       - label: Programming and robot control
-        details: "Python, C++, Cartesian control, inverse kinematics, contact-rich manipulation"
+        details: "Python, C/C++, MATLAB, SQL, Cartesian control, inverse kinematics, contact-rich manipulation"
 
       - label: Robotics and simulation tools
         details: "Franka Emika Panda, MuJoCo, ROS 2, Webots, OpenCV"
+
+      - label: Embedded systems and automation
+        details: "STM32, Raspberry Pi, PLC, IoT, Keil µVision, MATLAB/Simulink"
 
       - label: Wireless communications and antenna design
         details: "5G/6G MIMO, millimeter-wave antennas, terahertz antennas, Ku-band, metamaterial absorbers, CST Studio Suite"
 
       - label: Sustainable energy systems
-        details: "Photovoltaic simulation, smart grids, unsupervised wind-turbine operational anomaly detection"
+        details: "PVsyst, photovoltaic simulation, smart grids, unsupervised wind-turbine operational anomaly detection"
+
+      - label: Engineering and research software
+        details: "CST Studio Suite, COMSOL, SolidWorks, PTC Creo, AutoCAD, Gazebo, SCAPS-1D, NI Multisim, LaTeX, OriginPro"

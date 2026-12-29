@@ -2,10 +2,12 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: GitHub repositories and public projects by Fahim Shahriar.
+description: Open-source code, reproducible simulations, and engineering projects by Fahim Shahriar.
 nav: true
 nav_order: 4
 ---
+
+Explore code and project updates from Fahim Shahriar’s GitHub profile. The repository cards below are loaded from GitHub so descriptions and activity stay current.
 
 {% if site.data.repositories.github_users %}
 
