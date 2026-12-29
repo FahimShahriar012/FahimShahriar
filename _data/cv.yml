@@ -23,15 +23,13 @@ cv:
 
       - institution: Dhaka Imperial College
         area: Science
-        degree: Science Education
-        start_date: 2020
-        end_date: 2022
+        start_date: "2020"
+        end_date: "2022"
 
       - institution: Willes Little Flower School and College
         area: Science
-        degree: School and College Education
-        start_date: 2018
-        end_date: 2020
+        start_date: "2018"
+        end_date: "2020"
 
     Publications:
       - title: Hand-Gesture-Guided One-Demo-to-Many Robot Skill Generation with Teacher-Weighted Residual Correction in MuJoCo
@@ -176,20 +174,20 @@ cv:
         summary: Participating in China Red Cross Society volunteer activities at SWPU.
 
     Skills:
-      - name: Programming and robot control
-        keywords: [Python, C/C++, MATLAB, SQL, Cartesian control, inverse kinematics, contact-rich manipulation]
+      - label: Programming and robot control
+        details: "Python, C/C++, MATLAB, SQL, Cartesian control, inverse kinematics, contact-rich manipulation"
 
-      - name: Robotics and simulation tools
-        keywords: [Franka Emika Panda, MuJoCo, ROS 2, Webots, OpenCV]
+      - label: Robotics and simulation tools
+        details: "Franka Emika Panda, MuJoCo, ROS 2, Webots, OpenCV"
 
-      - name: Embedded systems and automation
-        keywords: [STM32, Raspberry Pi, PLC, IoT, Keil µVision, MATLAB/Simulink]
+      - label: Embedded systems and automation
+        details: "STM32, Raspberry Pi, PLC, IoT, Keil µVision, MATLAB/Simulink"
 
-      - name: Wireless communications and antenna design
-        keywords: [5G/6G MIMO, millimeter-wave antennas, terahertz antennas, Ku-band, metamaterial absorbers, CST Studio Suite]
+      - label: Wireless communications and antenna design
+        details: "5G/6G MIMO, millimeter-wave antennas, terahertz antennas, Ku-band, metamaterial absorbers, CST Studio Suite"
 
-      - name: Sustainable energy systems
-        keywords: [PVsyst, photovoltaic simulation, smart grids, unsupervised wind-turbine operational anomaly detection]
+      - label: Sustainable energy systems
+        details: "PVsyst, photovoltaic simulation, smart grids, unsupervised wind-turbine operational anomaly detection"
 
-      - name: Engineering and research software
-        keywords: [CST Studio Suite, COMSOL, SolidWorks, PTC Creo, AutoCAD, Gazebo, SCAPS-1D, NI Multisim, LaTeX, OriginPro]
+      - label: Engineering and research software
+        details: "CST Studio Suite, COMSOL, SolidWorks, PTC Creo, AutoCAD, Gazebo, SCAPS-1D, NI Multisim, LaTeX, OriginPro"
