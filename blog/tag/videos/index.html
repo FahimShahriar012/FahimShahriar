@@ -11,7 +11,7 @@
 ",
         "headline": "videos",
         
-        "sameAs": ["https://github.com/FahimShahriar012","https://www.linkedin.com/in/fahim-shahriar-b69b59379","https://www.researchgate.net/profile/Fahim-Shahriar-44/","https://orcid.org/0009-0000-1968-1588"],
+        "sameAs": ["https://github.com/FahimShahriar012","https://www.linkedin.com/in/fahim-shahriar-b69b59379","https://www.researchgate.net/profile/Fahim-Shahriar-44/","https://orcid.org/0009-0000-1968-1588",null],
         
         "name": "Fahim  Shahriar",
         "@context": "https://schema.org"
@@ -70,7 +70,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Education, research interests, technical skills, and volunteer experience.",
+          description: "Fahim Shahriar&#39;s education, research experience, publications, engineering work, and technical skills.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/FahimShahriar/cv/";
@@ -523,6 +523,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://orcid.org/0009-0000-1968-1588", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/FahimShahriar/assets/rendercv/rendercv_output/Fahim_Shahriar_CV.pdf", "_blank");
         },
       },{
       id: 'light-theme',
