@@ -1,12 +1,7 @@
 cv:
   name: Fahim Shahriar
-  label: Undergraduate Researcher | Electrical Engineering and Automation
+  headline: Undergraduate Researcher | Electrical Engineering and Automation
   location: Chengdu, China
-  summary: >
-    Undergraduate researcher at Southwest Petroleum University (SWPU) focused on robotic manipulation and human-robot interaction,
-    next-generation wireless communications, and sustainable energy systems. Long-term interests include autonomous driving and
-    industry-level digital transformation that connects simulation with real-world deployment.
-
   social_networks:
     - network: GitHub
       username: FahimShahriar012
@@ -14,22 +9,27 @@ cv:
       username: fahim-shahriar-b69b59379
 
   sections:
+    Research Focus:
+      - label: Focus
+        details: >-
+          Research interests include robotic manipulation and human-robot interaction, next-generation wireless communications, and sustainable energy systems. Long-term goals include autonomous driving and industry-level digital transformation bridging simulation and real-world deployment.
+
     Education:
       - institution: Southwest Petroleum University (SWPU)
         location: Chengdu, China
         area: Electrical Engineering and Automation
-        studyType: B.Eng.
+        degree: B.Eng.
         start_date: 2023-10
 
       - institution: Dhaka Imperial College
         area: Science
-        studyType: Science Education
+        degree: Science Education
         start_date: 2020
         end_date: 2022
 
       - institution: Willes Little Flower School and College
         area: Science
-        studyType: School and College Education
+        degree: School and College Education
         start_date: 2018
         end_date: 2020
 
@@ -41,14 +41,14 @@ cv:
         summary: Participating in China Red Cross Society volunteer activities at SWPU.
 
     Skills:
-      - name: Programming and robot control
-        keywords: "Python, C++, Cartesian control, inverse kinematics, contact-rich manipulation"
+      - label: Programming and robot control
+        details: "Python, C++, Cartesian control, inverse kinematics, contact-rich manipulation"
 
-      - name: Robotics and simulation tools
-        keywords: "Franka Emika Panda, MuJoCo, ROS 2, Webots, OpenCV"
+      - label: Robotics and simulation tools
+        details: "Franka Emika Panda, MuJoCo, ROS 2, Webots, OpenCV"
 
-      - name: Wireless communications and antenna design
-        keywords: "5G/6G MIMO, millimeter-wave antennas, terahertz antennas, Ku-band, metamaterial absorbers, CST Studio Suite"
+      - label: Wireless communications and antenna design
+        details: "5G/6G MIMO, millimeter-wave antennas, terahertz antennas, Ku-band, metamaterial absorbers, CST Studio Suite"
 
-      - name: Sustainable energy systems
-        keywords: "Photovoltaic simulation, smart grids, unsupervised wind-turbine operational anomaly detection"
+      - label: Sustainable energy systems
+        details: "Photovoltaic simulation, smart grids, unsupervised wind-turbine operational anomaly detection"
