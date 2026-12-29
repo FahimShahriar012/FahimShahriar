@@ -61,5 +61,6 @@ nav_order: 3
       <p>Long-term interests include autonomous driving and industry-level digital transformation, with a focus on carrying validated methods from simulation toward practical deployment.</p>
       <div class="research-project__tags"><span class="research-project__tag">Autonomous systems</span><span class="research-project__tag">Digital transformation</span><span class="research-project__tag">Deployment</span></div>
     </article>
+
   </div>
 </section>
