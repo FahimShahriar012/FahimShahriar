@@ -7,7 +7,7 @@ nav: true
 nav_order: 4
 ---
 
-Explore code and project updates from Fahim Shahriar’s GitHub profile. The repository cards below are loaded from GitHub so descriptions and activity stay current.
+Explore code and project updates from Fahim Shahriar’s GitHub profile. Public repository cards refresh from GitHub when this page opens, so new repositories appear here automatically.
 
 {% if site.data.repositories.github_users %}
 
@@ -48,13 +48,16 @@ Explore code and project updates from Fahim Shahriar’s GitHub profile. The rep
 {% endif %}
 {% endif %}
 
-{% if site.data.repositories.github_repos %}
-
 ## GitHub Repositories
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+<p id="github-repositories-status" role="status" aria-live="polite">Checking GitHub for the latest public repositories…</p>
+
+<div id="github-repositories" class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+  {% if site.data.repositories.github_repos %}
   {% for repo in site.data.repositories.github_repos %}
     {% include repository/repo.liquid repository=repo %}
   {% endfor %}
+  {% endif %}
 </div>
-{% endif %}
+
+<script src="{{ '/assets/js/github-repositories.js' | relative_url }}" defer></script>
