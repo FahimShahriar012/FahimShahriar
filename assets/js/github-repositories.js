@@ -71,9 +71,7 @@
       if (batch.length < 100) break;
     }
 
-    const publicRepositories = repositories.filter(
-      (repository) => repository && repository.name && repository.html_url && repository.owner?.login,
-    );
+    const publicRepositories = repositories.filter((repository) => repository && repository.name && repository.html_url && repository.owner?.login);
     const cards = document.createDocumentFragment();
     for (const repository of publicRepositories) cards.append(makeRepoCard(repository));
 

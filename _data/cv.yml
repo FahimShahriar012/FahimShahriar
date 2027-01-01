@@ -22,11 +22,13 @@ cv:
         start_date: 2023-10
 
       - institution: Dhaka Imperial College
+        location: Dhaka, Bangladesh
         area: Science
         start_date: "2020"
         end_date: "2022"
 
       - institution: Willes Little Flower School and College
+        location: Dhaka, Bangladesh
         area: Science
         start_date: "2018"
         end_date: "2020"
