@@ -1,6 +1,6 @@
 (() => {
-  const container = document.getElementById("github-repositories");
-  const status = document.getElementById("github-repositories-status");
+  const container = document.getElementById("github-repository-cards");
+  const status = document.getElementById("github-repository-status");
 
   if (!container || !status) return;
 
@@ -81,6 +81,6 @@
 
   loadRepositories().catch((error) => {
     console.error("Could not refresh public GitHub repositories:", error);
-    status.textContent = "Live repository refresh is unavailable right now; showing the saved list instead.";
+    status.textContent = "GitHub is unavailable right now. Please try again shortly.";
   });
 })();

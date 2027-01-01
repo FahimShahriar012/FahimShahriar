@@ -66,19 +66,13 @@ this page opens, so new repositories appear here automatically.
 
 ## GitHub Repositories
 
-<p id="github-repositories-status" role="status" aria-live="polite">
+<p id="github-repository-status" role="status" aria-live="polite">
   Checking GitHub for the latest public repositories…
 </p>
 
 <div
-  id="github-repositories"
+  id="github-repository-cards"
   class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center"
->
-  {% if site.data.repositories.github_repos %}
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
-  {% endfor %}
-  {% endif %}
 </div>
 
 <script src="{{ '/assets/js/github-repositories.js' | relative_url }}" defer></script>
