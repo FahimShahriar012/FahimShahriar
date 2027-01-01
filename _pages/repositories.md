@@ -70,9 +70,6 @@ this page opens, so new repositories appear here automatically.
   Checking GitHub for the latest public repositories…
 </p>
 
-<div
-  id="github-repository-cards"
-  class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center"
-</div>
+<div id="github-repository-cards" class="repositories d-flex flex-wrap"></div>
 
 <script src="{{ '/assets/js/github-repositories.js' | relative_url }}" defer></script>
