@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-nav: true
+nav: false
 nav_order: 1
 subtitle: "Undergraduate Researcher, Electrical Engineering and Automation, Southwest Petroleum University (SWPU), Chengdu, China."
 
@@ -27,6 +27,8 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+
+<h1><strong>Fahim Shahriar</strong></h1>
 
 I am an undergraduate researcher in Electrical Engineering and Automation at Southwest Petroleum University (SWPU) in Chengdu, China. My research interests span robotic manipulation and human–robot interaction, next-generation wireless communications, and sustainable energy systems.
 
