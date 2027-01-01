@@ -19,6 +19,17 @@ Explore code and project updates from Fahim Shahriar’s GitHub profile. The rep
   {% endfor %}
 </div>
 
+## Live GitHub Activity
+
+<div align="center">
+  <a href="https://github.com/FahimShahriar012">
+    <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FahimShahriar012&amp;theme=github_dark" alt="Live GitHub contribution summary for Fahim Shahriar" loading="lazy" />
+  </a>
+  <br />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FahimShahriar012&amp;theme=github_dark" alt="Live top languages by repository" loading="lazy" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FahimShahriar012&amp;theme=github_dark" alt="Live top languages by commit" loading="lazy" />
+</div>
+
 ---
 
 {% if site.repo_trophies.enabled %}
